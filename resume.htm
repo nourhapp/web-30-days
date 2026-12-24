@@ -4,17 +4,18 @@
 <head>
     <meta charset="UTF-8">
     <title>Resume - Nourh</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header > <h1>Resume Page</h1>
-        <nav> <a href="index.html">First Page</a><br>
+        <nav> <a href="index.html">First Page</a>
     <a href="about.html">Second Page</a> </nav>
     </header>
     <hr>
     <main> 
-        <section> <h2>About</h2>
+        <section class="card"><h2>About</h2>
            <p>I am Nourh, interested in Web Development and learning its basics and practicing.</p></section>
-        <section> <h2>Skills and courses</h2>
+        <section class="card"> <h2>Skills and courses</h2>
                     <ol>
                     <li>Open to learn</li>
                     <li>Teamwork</li>
@@ -23,7 +24,7 @@
                     <li>Go</li>
                 </ol> 
             
-            <table border="1">
+            <table>
 <thead>
     <tr>
     <th>Course</th> 
@@ -51,7 +52,7 @@
                 
                 
                 
-        <section> <h2>Contact</h2> 
+        <section class="card"> <h2>Contact</h2> 
             <form> 
                 <p>
                <label for="name">Name</label>
@@ -70,9 +71,9 @@
 
             <fieldset>
            <legend>Which part do you like?</legend>  
-            <label><input type="checkbox" name="part" value="about">About</label>
-            <label><input type="checkbox" name="part" value="skills and courses">Skills and courses</label>
-            <label><input type="checkbox" name="part" value="contact">Contact</label>   
+            <label><input type="checkbox" name="part" value="about"  > About</label>
+            <label><input type="checkbox" name="part" value="skills and courses"  > Skills and courses</label>
+            <label><input type="checkbox" name="part" value="contact"  > Contact</label>   
             </fieldset>
 
         
